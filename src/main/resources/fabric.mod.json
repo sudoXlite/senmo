@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "sunmo",
+  "version": "1.0.0",
+  "name": "SUNMO",
+  "description": "Aqlli, psixologik horror mob for Minecraft Java 1.20.1 Fabric",
+  "authors": ["Joxa Yusupov"],
+  "entrypoints": {
+    "main": [
+      "uz.sunmo.SunmoMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.20.1"
+  }
+}

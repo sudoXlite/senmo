@@ -1,0 +1,6 @@
+{
+  "entity.sunmo.name": "Sunmo",
+  "entity.sunmo.description": "An intelligent horror entity that stalks the player.",
+  "message.sunmo.spotted": "You feel like someone is watching you...",
+  "message.sunmo.attack": "Sunmo strikes from the shadows!"
+}
